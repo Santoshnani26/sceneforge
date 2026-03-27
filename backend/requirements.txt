@@ -1,0 +1,24 @@
+# SceneForge Backend — Python Dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Web framework ─────────────────────────────────────────────
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+
+# ── Video rendering ───────────────────────────────────────────
+moviepy==1.0.3       # Core video editing (wraps FFmpeg)
+Pillow==10.2.0       # Image manipulation, text overlays
+numpy==1.26.3        # Frame array operations
+
+# ── HTTP / networking ─────────────────────────────────────────
+requests==2.31.0     # Image fetching from Unsplash
+
+# ── Optional: ElevenLabs TTS (uncomment to enable) ───────────
+# elevenlabs==0.2.27
+
+# ── System requirement (install separately) ───────────────────
+# macOS:   brew install ffmpeg
+# Ubuntu:  sudo apt-get install ffmpeg
+# Windows: https://ffmpeg.org/download.html
